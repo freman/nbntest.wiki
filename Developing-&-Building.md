@@ -8,7 +8,7 @@ I'm going to cover instructions for Linux and MacOS (basically plagiarising the 
 
 Grab the latest go1.*.*.darwin-amd64.pkg, once it's finished downloading, double click and install and that's basically done.
 
-To make your life easier you can edit your .bashrc and add
+To make your life easier you can edit the .bashrc in your home dir (you might need to create one) and add
 
 ```
 GOPATH=$HOME/go
